@@ -1,4 +1,4 @@
-// Optional light/dark toggle. Safe to delete along with the button in index.html.
+// fun lil light dark toggle that NEEDS to exist ofc
 (function () {
   var root = document.documentElement;
   var btn = document.getElementById("theme");
